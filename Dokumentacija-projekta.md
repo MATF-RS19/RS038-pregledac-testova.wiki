@@ -53,3 +53,16 @@ cvGaussianBlur(img, (x,y), 0);
 * C - double promenljiva koja se koristi za algoritamsko izracunavanje
 
 ***
+
+**cv::namedWindow**
+
+void namedWindow(const string& winname, int flags=WINDOW_AUTOSIZE)
+
+name - ime prozora koje ce biti setovano pri njegovom otvaranju
+flags - flegovi koje prozor podrzava
+	WINDOW_NORMAL - korisnik moze da resizeuje sam prozor
+	WINDOW_AUTOSIZE - prozor se automatski sam resizeuje da bude velicine slike koja treba da bude prikazana sa imgshow, ne moze da se promeni velicina prozora
+	WINDOW_OPENGL - prozor koji se pravi ce biti napravljen sa opengl podrskom
+
+
+***
