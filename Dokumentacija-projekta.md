@@ -1,3 +1,55 @@
 Dobro dosli na stranicu dokumentacije **projekta Pregledac Testova** za predmet Razvoj Softvera, Matematickog Fakulteta u Beogradu!
 
 U prilogu cemo vam pribliziti informacije o nasem projektu kao i objasniti funkcije koje smo koristili unutar istog.
+
+Funkcije koriscene unutar projekta:
+
+
+***
+
+**imgread**
+
+imread(filename[, flags]);
+
+* filename - ime fajla koji se loaduje
+
+* flags - moze da primi sliku sa bojom, grayscale ili bilo koje dubine za konverziju
+
+
+***
+
+**Mat - tip** 
+
+Mat je struktura koja sadrzi dva dela, 
+
+* header - sadrzi informaciju o velicini matrice, metodu koja se koristi za cuvanje, na kojoj adresi je matrica sacuvana
+
+* pokazivac na matricu koja sadrzi pixel vrednosti 
+
+***
+
+**GaussianBlur**
+
+cvGaussianBlur(img, (x,y), 0);
+
+* img - slika nad kojom se primenjuje blur
+
+* (x,y) - dimenzije matrice kernela nad kojim treba da se primeni blur
+
+***
+
+**adaptiveThreshold**
+
+ cv.adaptiveThreshold (src, dst, maxValue, adaptiveMethod, thresholdType, blockSize, C);
+
+* src - slika na kojoj se primenjuje
+*  dst - slika u koju  pretvaramo nasu, mora biti istog tipa i velicine
+*  maxValue - ne 0 vrednost gustine piksela koje radi
+*  adaptiveMethod - metoda na osnovu koje se racuna sta uzima u obzir ili ne, moze biti:
+* * cv.ADAPTIVE_THRESH_MEAN_C
+* * cv.ADAPTIVE_THRESH_GAUSSIAN_C
+* thresholdType - tip integerske vrednosti koja reprezentuje threshold koji ce se koristiti
+* blockSize - tip promenljive koji se koristi za reprezentaciju okoline u odnosu na koju se racuna da li da se primenjuje funkcija ili ne
+* C - double promenljiva koja se koristi za algoritamsko izracunavanje
+
+***
