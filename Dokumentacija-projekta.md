@@ -221,6 +221,29 @@ HoughCircles(src_gray, circles, CV_HOUGH_GRADIENT, dp = 1, min_dist, param_1 = 2
 
 ***
 
+**cvRound**
+
+Funkcija zaokruzuje vrednost na najblizu vrednost integera
+
+***
+
+**circle**
+
+Funkcija koja iscrtava krug.
+void circle(Mat& img, Point center, int radius, const Scalar& color, int thickness = 1, int lineType = 8, int shift = 0)
+
+***
+
+**countNonZero**
+
+int countNonZero(InputArray src);
+Elemente unutar datog niza koji nisu 0 broji.
+
+***
+
+**Rect**
+
+Tamplate za klasu koja pravi 2D pravougaonike.
 
 
 
