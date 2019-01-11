@@ -181,6 +181,47 @@ Popunjava strukturu sa nulama.
 
 ***
 
+**getPerspectiveTransform**
+
+Izracunava perspektivu transformacije 4 para tacaka.
+Mat getPerspectiveTransform(InputArray src, InputArray dst);
+* src - koordinate soruce slike tj tacaka koje predstavljaju njenu perspektivu
+* dst - koordinate destination slike tj tacaka koje predstavljaju njenu perspektivu
+
+***
+
+**warpPerspective**
+
+void warpPerspective(InputArray src, OutputArray dst, InputArray M, Size dsize, int flags = INTER_LINEAR, int borderMode = BORDER_CONSTANT, const Scalar &borderValue = Scalar());
+
+* src - ulazna slika
+* dst - izlazna slika koja ima isti dsize kao i src
+* M - transformaciona matrica
+* dsize - velicina izlazne slike
+* flags - kombinacija interpolacionih metoda INTER_LINEAR ili INTER_NEAREST i opcionog flaga WARP_INVERSE_MAP, onda setuje M kao inverznu transformaciju
+* barMode - pixelna extrapolaciona metoda BORDER_CONST ili BORDER_REPLICATE
+* border_value - vrednost za konstantan border, defaultno je 0
+
+***
+
+**HoughCircles**
+
+Primenjuje se Hough transformacija nad krugovima.
+HoughCircles(src_gray, circles, CV_HOUGH_GRADIENT, dp = 1, min_dist, param_1 = 200, param_2 = 100, min_radius = 0, max_radius = 0);
+
+* srd - ulana slika, grayscale
+* circles - vektor koji sadrzi x, y i r za svaki detektovani krug
+* CV_HOUGH_GRADIENT - definise metodu detekcije kruga
+* dp = 1 - inverzni odnos rezulucije
+* min_dist = src_gray.rows/8 - minimalna destinacija izmedju detektovanih krugoba
+* param_1 - gornja granica za interni edge detektor
+* param_2 - limit za detekciju centra
+* min_radius - minimalani radius koji moze da se detektuje, ukoliko je nepoznato stavimo 0
+* max_radius - maksimalni radius koji moze da se detektuje, ukoliko je nepoznato stavimo 0
+
+***
+
+
 
 
 
