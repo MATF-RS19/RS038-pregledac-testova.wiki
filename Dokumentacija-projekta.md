@@ -162,6 +162,24 @@ mogucnosti:
 
 ***
 
+**line**
+
+Funkcija koja iscrtava liniju izmedju dve tacke
+void line(Mat& img, Point pt1, Point pt2, const Scalar& color, int thickness = 1, int lineType = 8, int shift = 0);
+
+***
+
+**boundingRect**
+
+Izracunava gornji desni pravougaonik za datu matricu tacaka.
+
+***
+
+**cv::Mat::zeros**
+
+Popunjava strukturu sa nulama.
+
+***
 
 
 
