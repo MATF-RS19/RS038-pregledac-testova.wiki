@@ -46,8 +46,8 @@ cvGaussianBlur(img, (x,y), 0);
 *  dst - slika u koju  pretvaramo nasu, mora biti istog tipa i velicine
 *  maxValue - ne 0 vrednost gustine piksela koje radi
 *  adaptiveMethod - metoda na osnovu koje se racuna sta uzima u obzir ili ne, moze biti:
-* * cv.ADAPTIVE_THRESH_MEAN_C
-* * cv.ADAPTIVE_THRESH_GAUSSIAN_C
+        - cv.ADAPTIVE_THRESH_MEAN_C
+        - cv.ADAPTIVE_THRESH_GAUSSIAN_C
 * thresholdType - tip integerske vrednosti koja reprezentuje threshold koji ce se koristiti
 * blockSize - tip promenljive koji se koristi za reprezentaciju okoline u odnosu na koju se racuna da li da se primenjuje funkcija ili ne
 * C - double promenljiva koja se koristi za algoritamsko izracunavanje
@@ -56,13 +56,13 @@ cvGaussianBlur(img, (x,y), 0);
 
 **cv::namedWindow**
 
-void namedWindow(const string& winname, int flags=WINDOW_AUTOSIZE)
+void namedWindow(const string& name, int flags=WINDOW_AUTOSIZE)
 
-name - ime prozora koje ce biti setovano pri njegovom otvaranju
-flags - flegovi koje prozor podrzava
-	WINDOW_NORMAL - korisnik moze da resizeuje sam prozor
-	WINDOW_AUTOSIZE - prozor se automatski sam resizeuje da bude velicine slike koja treba da bude prikazana sa imgshow, ne moze da se promeni velicina prozora
-	WINDOW_OPENGL - prozor koji se pravi ce biti napravljen sa opengl podrskom
+* name - ime prozora koje ce biti setovano pri njegovom otvaranju
+* flags - flegovi koje prozor podrzava
+ 	- WINDOW_NORMAL - korisnik moze da resizeuje sam prozor
+ 	- WINDOW_AUTOSIZE - prozor se automatski sam resizeuje da bude velicine slike koja treba da bude prikazana sa imgshow, ne moze da se promeni velicina prozora
+* 	WINDOW_OPENGL - prozor koji se pravi ce biti napravljen sa opengl podrskom
 
 
 ***
