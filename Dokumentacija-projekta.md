@@ -46,8 +46,8 @@ cvGaussianBlur(img, (x,y), 0);
 *  dst - slika u koju  pretvaramo nasu, mora biti istog tipa i velicine
 *  maxValue - ne 0 vrednost gustine piksela koje radi
 *  adaptiveMethod - metoda na osnovu koje se racuna sta uzima u obzir ili ne, moze biti:
-        - cv.ADAPTIVE_THRESH_MEAN_C
-        - cv.ADAPTIVE_THRESH_GAUSSIAN_C
+ 	- cv.ADAPTIVE_THRESH_MEAN_C
+ 	- cv.ADAPTIVE_THRESH_GAUSSIAN_C
 * thresholdType - tip integerske vrednosti koja reprezentuje threshold koji ce se koristiti
 * blockSize - tip promenljive koji se koristi za reprezentaciju okoline u odnosu na koju se racuna da li da se primenjuje funkcija ili ne
 * C - double promenljiva koja se koristi za algoritamsko izracunavanje
@@ -66,3 +66,13 @@ void namedWindow(const string& name, int flags=WINDOW_AUTOSIZE)
 
 
 ***
+
+**cv::resizeWindow**
+
+void resizeWindow(const string& name, int width, int height)
+
+* name - ime prozora koje ce biti setovano pri njegovom otvaranju
+* width - sirina novog prozora 
+* height - visina novog prozora
+
+
