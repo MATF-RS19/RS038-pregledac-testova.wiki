@@ -145,4 +145,24 @@ HoughLines(dst, lines, rho, theta, threshold, srn, stn);
 
 ***
 
+**cvtColor**
+
+Funkcija koja konvertuje sliku iz jednog color spacea u drugi.
+void cvtColor(InputArray src, OutputArray dst, int code, int dstCn = 0);
+* src - slika ulaza 8/16 bitna unsigned slika
+* dst - slika izlaza istih dimenzija
+* code - color space konverzijski kod
+
+mogucnosti:
+1. 0 to 255 for CV_8U images
+2. 0 to 65535 for CV_16U images
+3. 0 to 1 for CV_32F images
+
+* dstCn - broj kanala za destinacionu sliku, ako je stavljeno 0 sam izracuna na osnovu src i code
+
+***
+
+
+
+
 
