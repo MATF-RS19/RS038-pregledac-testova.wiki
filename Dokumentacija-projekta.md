@@ -105,4 +105,11 @@ void bitwise_not(InputArray src, OutputArray dst, InputArray mask=noArray());
 * dst - izlazni niz iste velicine kao ulazni
 * mask - opciona operaciona maska koja podesava izlaz
 
+***
 
+**cv::Size - struktura**
+
+Struktura koja sadrzi visinu i sirinu.
+
+
+***
