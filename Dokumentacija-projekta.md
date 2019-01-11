@@ -124,4 +124,25 @@ void sortCorners(std::vector<cv::Point2f>& cornersm cv::Point2f center);
 
 ***
 
+**HoughLines**
+
+Koristi sistem Hough transformacije nad binarnom slikom. Parametri funkcije su sledeci:
+
+HoughLinesP(dst, lines, rho, theta, threshold, minLineLength, maxLineGap);
+
+* dst - izlaz detektora ivice slike
+* lines - vektor koji cuva parametre za detektovane linije
+* rho - rezolucija parametra r u pikselima, obicno koristimo 1 piksel
+* theta - rezulucija parametra theta u radijanima, koristimo 1 stepen tako sto pozivamo CV_PI/180
+* threshold - minimum broj preseka za 'detektovanje' linije
+* minLinLength - minimum broj tacaka koje se racunaju kao linija, sve za manje tacaka se odbacuje
+* maxLineGap - maximum rastojanje dve tacke se jos uvek smatra kao linija
+
+HoughLines(dst, lines, rho, theta, threshold, srn, stn);
+
+* stn - delitelj razlike distance rezolucije parametra theta
+* srt - 
+
+***
+
 
