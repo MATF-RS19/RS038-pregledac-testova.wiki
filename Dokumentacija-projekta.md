@@ -7,7 +7,7 @@ Funkcije koriscene unutar projekta:
 
 ***
 
-**imgread**
+**imread**
 
 imread(filename[, flags]);
 
@@ -69,10 +69,23 @@ void namedWindow(const string& name, int flags=WINDOW_AUTOSIZE)
 
 **cv::resizeWindow**
 
-void resizeWindow(const string& name, int width, int height)
+void resizeWindow(const string& name, int width, int height);
 
 * name - ime prozora koje ce biti setovano pri njegovom otvaranju
 * width - sirina novog prozora 
 * height - visina novog prozora
+
+
+***
+
+**imshow**
+
+void imshow(const string& name, InputArray mat);
+
+name - ime prozora koje ce biti setovano pri njegovom otvaranju
+mat - slika koja se prikazuje
+
+
+***
 
 
