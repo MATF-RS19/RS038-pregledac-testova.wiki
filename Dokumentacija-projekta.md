@@ -88,4 +88,21 @@ mat - slika koja se prikazuje
 
 ***
 
+**waitkey**
+
+int waitKey(int delay=0);
+
+delay - vrednost u milisekundama koja se ceka, 0 je specijalna vrednost koja oznacava beskonacno
+
+
+***
+
+**bitwise_not**
+
+void bitwise_not(InputArray src, OutputArray dst, InputArray mask=noArray());
+
+* src - ulazni niz
+* dst - izlazni niz iste velicine kao ulazni
+* mask - opciona operaciona maska koja podesava izlaz
+
 
