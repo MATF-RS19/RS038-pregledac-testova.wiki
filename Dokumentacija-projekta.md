@@ -113,3 +113,11 @@ Struktura koja sadrzi visinu i sirinu.
 
 
 ***
+sortCorners
+Funkcija koja prima vektor tacaka koje odredjuju 4 coska okvira slike u kojoj treba da se detektuje kao i centralnu tacku na osnovu koje treba da sortira tacke.
+
+void sortCorners(std::vector<cv::Point2f>& cornersm cv::Point2f center);
+
+corners - coskovi okvira koji koristimo
+center - centralna tacka koju koristimo za osnovu sortiranja
+
