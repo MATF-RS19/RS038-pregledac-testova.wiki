@@ -82,8 +82,8 @@ void resizeWindow(const string& name, int width, int height);
 
 void imshow(const string& name, InputArray mat);
 
-name - ime prozora koje ce biti setovano pri njegovom otvaranju
-mat - slika koja se prikazuje
+* name - ime prozora koje ce biti setovano pri njegovom otvaranju
+* mat - slika koja se prikazuje
 
 
 ***
@@ -92,7 +92,7 @@ mat - slika koja se prikazuje
 
 int waitKey(int delay=0);
 
-delay - vrednost u milisekundama koja se ceka, 0 je specijalna vrednost koja oznacava beskonacno
+* delay - vrednost u milisekundama koja se ceka, 0 je specijalna vrednost koja oznacava beskonacno
 
 
 ***
@@ -230,6 +230,7 @@ Funkcija zaokruzuje vrednost na najblizu vrednost integera
 **circle**
 
 Funkcija koja iscrtava krug.
+
 void circle(Mat& img, Point center, int radius, const Scalar& color, int thickness = 1, int lineType = 8, int shift = 0)
 
 ***
@@ -237,6 +238,7 @@ void circle(Mat& img, Point center, int radius, const Scalar& color, int thickne
 **countNonZero**
 
 int countNonZero(InputArray src);
+
 Elemente unutar datog niza koji nisu 0 broji.
 
 ***
