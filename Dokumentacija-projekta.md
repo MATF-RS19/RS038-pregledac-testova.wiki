@@ -113,7 +113,7 @@ Struktura koja sadrzi visinu i sirinu.
 
 
 ***
-**sortCorners**
+**sortirajCoskove**
 
 Funkcija koja prima vektor tacaka koje odredjuju 4 coska okvira slike u kojoj treba da se detektuje kao i centralnu tacku na osnovu koje treba da sortira tacke.
 
