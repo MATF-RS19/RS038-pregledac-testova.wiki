@@ -119,7 +119,7 @@ Funkcija koja prima vektor tacaka koje odredjuju 4 coska okvira slike u kojoj tr
 
 void sortirajCoskove(std::vector<cv::Point2f>& coskovi cv::Point2f centar);
 
-* corners - coskovi okvira koji koristimo
+* coskovi - coskovi okvira koji koristimo
 * center - centralna tacka koju koristimo za osnovu sortiranja
 
 ***
@@ -255,3 +255,11 @@ Funkcija je preuzeta sa odgovora na stackoverflow, u prilogu je link:
 
 http://answers.opencv.org/question/175145/im-trying-to-detect-edgeswalls-on-an-image-of-a-room/
 
+***
+
+**QFileDialog**
+
+Widget koji koristimo unutar GUI da dobijemo FileExplorer za dati sistem. Prilikom rada sa Qt i Ubuntu sistemom postoji problem sa pokretanjem standardnog FileExplorera pa uz flag QFileDialog::DontUseNativeDialog kao poslednji argument funkcije da bi Qt pokrenuo svoj FileExplorer.
+
+
+***
