@@ -117,7 +117,7 @@ Struktura koja sadrzi visinu i sirinu.
 
 Funkcija koja prima vektor tacaka koje odredjuju 4 coska okvira slike u kojoj treba da se detektuje kao i centralnu tacku na osnovu koje treba da sortira tacke.
 
-void sortCorners(std::vector<cv::Point2f>& cornersm cv::Point2f center);
+void sortirajCoskove(std::vector<cv::Point2f>& coskovi cv::Point2f centar);
 
 * corners - coskovi okvira koji koristimo
 * center - centralna tacka koju koristimo za osnovu sortiranja
@@ -248,5 +248,10 @@ Elemente unutar datog niza koji nisu 0 broji.
 Tamplate za klasu koja pravi 2D pravougaonike.
 
 
+**Izracunaj presek**
 
+Funkcija je preuzeta sa odgovora na stackoverflow, u prilogu je link:
+
+
+http://answers.opencv.org/question/175145/im-trying-to-detect-edgeswalls-on-an-image-of-a-room/
 
